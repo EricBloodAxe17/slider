@@ -1,1 +1,1 @@
-# slider.......in process
+# slider
