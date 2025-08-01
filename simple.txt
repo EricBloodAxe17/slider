@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Image Slider</h1>
+    <button onclick="change()">Change</button><br>
+    <div id="cont"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+###############################################################
+let nowindex=1;
+let total=8;
+function change() {
+    if (nowindex>=total) {
+        nowindex=1;
+    }
+    img=`<img src="/images/b${nowindex}.jpg" alt="Image ${nowindex}">`;
+    document.getElementById("cont").innerHTML=img
+    nowindex++;
+}
+###############################################################
+button{
+    border-radius: 5px;
+    box-shadow: 3px 3px;
+    width: 90px;
+    height: 40px;
+    font-size: large;
+    cursor: pointer;
+    
+}
+###############################################################
